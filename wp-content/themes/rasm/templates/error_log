@@ -1,0 +1,2 @@
+[04-Sep-2025 11:04:50 UTC] PHP Warning:  Unknown: Failed to open stream: No such file or directory in Unknown on line 0
+[04-Sep-2025 11:04:50 UTC] PHP Fatal error:  Failed opening required '/home/m9glwvkbyf1g/themeholy.com/wordpress/rasm/wp-content/themes/rasm/templates/content-single-video.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in Unknown on line 0
